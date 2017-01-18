@@ -23,3 +23,16 @@
 {"api":1,"status":"ok","pin":13,"value":0,"mode":1}
 {"api":1,"status":"ok","key":"count","value":134.65}
 ```
+
+## Code Example
+
+#### Arduino:
+
+- Arduino IDE 1.8.0 or above is required.
+- Check out `File > Examples > DuoKit` in your Arduino IDE.
+
+#### DuoKit Browser (iOS):
+
+- An example that utilizes Apple's Bonjour service to look for available **DuoKit enabled** boards within LAN, then load the Basic-sketch-enabled ones with pre-defined UI settings.
+- Xcode 8.0 or above is required.
+- See `/src/Example/iOS/DuoKit Browser/DuoKit Browser.xcworkspace`.
