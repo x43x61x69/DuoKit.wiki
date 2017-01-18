@@ -1,5 +1,3 @@
-# Installation
-
 > As this library requires much of flash memory, it's recommanded to use an **Arduino Mega 2560 R3** or **Zero** with a **Yún Shield** if your pre-existed sketches were large.
 
 ## Arduino Library
@@ -8,10 +6,10 @@
 - Choose **DuoKit** folder within the `/lib/` folder of this repo.
 - Restart Arduino IDE.
 
-*Or simply create a symlink to the repo (e.g. macOS):*
-```
-ln -s lib/Arduino/DuoKit ~/Documents/Arduino/libraries/DuoKit
-```
+> Or simply create a symlink to the repo (e.g. macOS):
+> ```
+> ln -s lib/Arduino/DuoKit ~/Documents/Arduino/libraries/DuoKit
+> ```
 
 ## OpenWRT Configuration
 
@@ -38,7 +36,7 @@ avahi-daemon --reload
 
 > Make sure you have firmware version **v0.9.4** or higher to prevent network issues.
 
-Enable Yun Bridge on LinkIt 7688 Duo before use this library:
+Enable Yun Bridge on LinkIt 7688 Duo before using this library:
 ```
 uci set yunbridge.config.disabled='0'
 uci commit
